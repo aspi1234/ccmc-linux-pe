@@ -16,7 +16,7 @@ To run this container, type the following commands :
 
 1. Starting the container: `podman run -d --name <container-name> --hostname linux-pe --privileged -v /sys/fs/cgroup:/sys/fs/cgroup:ro docker.io/aspi858/ccmc-linux-pe:latest`
 
-2. Enter into the container: `podman exec -it <container-name>`
+2. Enter into the container: `podman exec -it <container-name> bash`
 
 3. Restarting the container: `podman restart <container-name>`
 
